@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faculty Timetable</title>
+</head>
+<body >
+    <h1 style="text-align: center; color: blueviolet; font-style: inherit;">Faculty Timetable</h1>
+    <form>
+        <fieldset>
+        <legend style="text-align: center;">Search timetable</legend>
+        <label><b>Academic year</b></label><br>
+        <select name="academicyear" required>
+            <option value="">Select the academic year</option>
+            <option value="2026-2027" selected>2026-2027</option>
+            <option value="2025-2026">2025-2026</option>
+        </select><br><br>
+        <label><b>Semester id</b></label><br>
+        <select name="semesterid" required>
+            <option value="">Select the semester</option>
+            <option value="Even Sem" selected>Even Sem</option>
+            <option value="Odd Sem">Odd Sem</option>
+        </select><br><br>
+        <input type="submit" value="Search">
+        <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+    <h2 style="text-align: center;">Academic Timetable</h2>
+    <p>Showing <b>1-5</b> of <b>5</b> items.</p>
+
+    <table border="2" style="width: 100;">
+        <tr>
+            <th>Oday</th>
+            <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th>
+            <th>7</th><th>8</th><th>9</th><th>10</th>
+        </tr>
+        <tr>
+            <td>Mon</td>
+            <td>-</td><td>-</td>
+            <td>26SC1204E-L - S15 MA -RoomNo-C009</td>
+            <td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+        <tr>
+            <td>Tue</td>
+            <td>-</td><td>-</td>
+            <td>26SC1204E-L - S15 MA -RoomNo-C009</td>
+            <td>26SC1204E-L - S15 MA -RoomNo-C009</td>
+            <td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+        <tr>
+            <td>Thu</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>26SC1204E-P - S15 A -RoomNo-F607</td>
+            <td>26SC1204E-P - S15 A -RoomNo-F607</td>
+            <td>-</td><td>-</td>
+        </tr>
+        <tr>
+            <td>Fri</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td>
+            <td>26SC1204E-P - S15 A -RoomNo-F406</td>
+            <td>26SC1204E-P - S15 A -RoomNo-F406</td>
+        </tr>
+        <tr>
+            <td>Sat</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>26SC1204E-P - S15 A -RoomNo-F107</td>
+            <td>26SC1204E-P - S15 A -RoomNo-F107</td>
+            <td>-</td><td>-</td>
+        </tr>
+    </table>
+</body>
+</html>

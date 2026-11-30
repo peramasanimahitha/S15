@@ -1,0 +1,152 @@
+1.HTML is a web development programming used to create static websites ex: youtube, kluerp etc.
+2.the structure of HTML program 
+  1. HTML program is collection of different tags.
+  2. every tag must have open and closed tags
+    ex: 
+    <html>....open tag
+    <html>....closed tag
+   ---------------------------------------------------------------
+    <head>
+    </head>
+    --------------------------------------------  
+ Structure of html program:
+ <!Doctype>
+ <html>
+ <title>
+ </title>
+ <body>
+ ---------------------
+ --------------------------
+ ---------------------------------
+ </body>
+ </html>
+various tags used in web development or web design :
+1.Heading tags:
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+<h1>Full stack web development</h1>
+<h3>Sub heading</h3>
+------------------------------------
+my name is mahitha I am from cse1 dept
+<p>my name is mahitha I am from cse1 dept</p>
+<br>...break tag or self ended tag
+<hr>
+------------------------------------------
+example:
+write an html program to display employee table with the following details
+emdid
+empname
+empsalary
+emoimage
+edit:
+delete
+
+sol
+<table>....</table>
+<tr>....</tr>....table row
+<th>....</th>.....table heading
+<td>.....</td>.....table data
+-----------------------------------------------------------------------------------------
+image tag:
+
+<img src="nameof theimage along with extension" alt="not found", width= 50px,height=50px>
+<img src="images.webp" alt="not found', width=50px and height=50px>
+----------------------------------------------------------------------
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+---------------------------------------------------------------------------------------------
+What is CSS?
+
+Cascading Style sheets.
+
+used to beautiful the HTML pages.
+
+How many ways we can apply CSS to an HTML Document?
+1.inline CSS
+2.Internal CSS
+3.External CSS and for every type allow us to apply various ways to arrange elements in the web page 
+
+1.css to a tag
+2.css to a Id
+3.css to a class
+---------------------------------------------------------------------------
+List:
+what is the perpose of abbr tag in HTML:
+ Abbr stands for abbreviation:
+Syntax:
+<abbr></abbr>
+ 
+various kinds of tags used to display the content in webpage?
+
+
+
+
+forms in HTML:
+forms used to create login and registration pages etc....
+<label>enter your name</label>:
+<input type="text">
+<label>enter your password</label>
+<input type="password">
+<button>click me</button>
+</form>
+----------------------------------------------------------------------------
+Flex and grid in CSS:
+flex is a CSS layout used to place the HTML elements in Flexible positions in web page.
+Ex: place html element in left and right or place html element on topm of the web page or the bottom of the web page.
+Properties :
+display: flex;
+flex-direction: left, right , reverse-right and reverse-left
+justify-content: space around, space between, center.
+flex-wrap: nm wrap, wrap. reverse wrap
+--------------------------------------------------------------------
+grid in CSS:
+grid is a layout used to arrange html elements in a proper position by using flex 
+grid properties:
+1. grid-template-rows
+2. grid-template-columns
+3. grid-row
+4. grid-column
+----------------------------------------------------------------------------------------
+GIT:
+Global Information Tracker.
+git is a distributed version control system , GITHUB is a software used to store , retrieve ,process, and exchange information. 
+Step1)Download and install git into your system
+Step2)Check the git version after successful installation to check the version: First, open command prompt (Windows  + R) in the command prompt, use the command git --version.
+Step3)create a folder with the name Data
+      open that folder with vs code
+      in the vs code , open the terminal
+      *make sure your terminal is in the CMD mode or not.
+
+List of commands used to transfer the data from local system to the remote system
+
+Create a Repo. Repo means a folder we have 2 kinds of repo are there
+1. Local Repo
+2.Remote Repo
+
+List of the commands used in terminal:
+1)git init(after using this command a ,md file is created in localrepo, some times this file may in hidden mode to visible the .md file)
+2)git config --global user.name "username" what you have given at the time of GitLab account creation
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ GIT NOTES:
+ ---------------
+in the terminal :
+1)git init
+2)git config --global user.name "peramasanimahitha"
+3)git config --global user.email "peramasanimahitha@gmail.com"
+4)git remote add origin HTTPLINK paste here
+after that create 2 html files
+5)git add .
+6)git commit -m"first commit"
+7)git push -u origin master or main
+
+
+
+
+
+
+
+
+
